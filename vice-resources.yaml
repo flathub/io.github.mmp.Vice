@@ -1,18 +1,8 @@
 - type: file
-  url: https://vice-resources.pharr.org/5125f0232e2ad85e9101173a69691d10884899d881b636af7376a34aaf36b702
-  sha256: 5125f0232e2ad85e9101173a69691d10884899d881b636af7376a34aaf36b702
+  url: https://vice-resources.pharr.org/b17d773c9ca712e4b1f56f46e57ac9430eb0b841436a9d2f13622a81382be530
+  sha256: b17d773c9ca712e4b1f56f46e57ac9430eb0b841436a9d2f13622a81382be530
   dest: resources/models
-  dest-filename: ggml-base.en-jlvatc-q5_0.bin
-- type: file
-  url: https://vice-resources.pharr.org/c009de99eca9a979340e33a288528a491d5ecb79d007879685b1483957779367
-  sha256: c009de99eca9a979340e33a288528a491d5ecb79d007879685b1483957779367
-  dest: resources/models
-  dest-filename: ggml-medium.en-jlvatc-q5_0.bin
-- type: file
-  url: https://vice-resources.pharr.org/b861692c042876ce3134e607292d8f90bed2bc1eb5a1e74500576e8ca89d85f1
-  sha256: b861692c042876ce3134e607292d8f90bed2bc1eb5a1e74500576e8ca89d85f1
-  dest: resources/models
-  dest-filename: ggml-small.en-jlvatc-q5_0.bin
+  dest-filename: ggml-rasr-parakeet-v1-q8_0.bin
 - type: file
   url: https://vice-resources.pharr.org/7b707d8cbac62846e829f32fae31ba02eeedeabfa0ab387a553daaf064a35b73
   sha256: 7b707d8cbac62846e829f32fae31ba02eeedeabfa0ab387a553daaf064a35b73
