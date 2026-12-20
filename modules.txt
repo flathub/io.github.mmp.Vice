@@ -601,9 +601,6 @@ github.com/tklauser/go-sysconf
 # github.com/tklauser/numcpus v0.6.1
 ## explicit; go 1.13
 github.com/tklauser/numcpus
-# github.com/tosone/minimp3 v1.0.2
-## explicit; go 1.18
-github.com/tosone/minimp3
 # github.com/twpayne/go-geom v1.6.1
 ## explicit; go 1.22
 github.com/twpayne/go-geom

@@ -112,11 +112,6 @@
   strip-components: 4
   type: archive
   url: https://proxy.golang.org/github.com/shirou/gopsutil/v3/@v/v3.24.5.zip
-- dest: vendor/github.com/tosone/minimp3
-  sha256: 2ddaf8cc3b7560b6a515c5ab573205fa3302e531ce42588e317932b243fdce48
-  strip-components: 3
-  type: archive
-  url: https://proxy.golang.org/github.com/tosone/minimp3/@v/v1.0.2.zip
 - dest: vendor/github.com/veandco/go-sdl2
   sha256: f0418f6f6f2e142d8a6a8aed8507ecd632414119ab1b5f1b47b82b502af1e064
   strip-components: 3
