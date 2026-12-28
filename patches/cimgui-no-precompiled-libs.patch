@@ -38,17 +38,17 @@ index 3adcb9e6..ea91252d 100644
  // #cgo amd64,windows LDFLAGS: -L${SRCDIR}/../../lib/windows/x64 -l:cimgui.a
  // #cgo amd64,darwin LDFLAGS: ${SRCDIR}/../../lib/macos/x64/cimgui.a
 diff --git a/backend/glfwbackend/glfw_backend.go b/backend/glfwbackend/glfw_backend.go
-index 01f54103..1982f28c 100644
+index b03601e8..1018032e 100644
 --- a/backend/glfwbackend/glfw_backend.go
 +++ b/backend/glfwbackend/glfw_backend.go
 @@ -1,6 +1,6 @@
- package glfwbackend
- 
+package glfwbackend
+
 -// #cgo amd64,linux LDFLAGS: ${SRCDIR}/../../lib/linux/x64/libglfw3.a -ldl -lGL -lX11
 +// #cgo linux LDFLAGS: -lglfw3 -ldl -lGL -lX11
- // #cgo amd64,windows LDFLAGS: -L${SRCDIR}/../../lib/windows/x64 -l:libglfw3.a -lgdi32 -lopengl32 -limm32
- // #cgo darwin LDFLAGS: -framework Cocoa -framework IOKit -framework CoreVideo
- // #cgo amd64,darwin LDFLAGS: ${SRCDIR}/../../lib/macos/x64/libglfw3.a
+// #cgo amd64,windows LDFLAGS: ${SRCDIR}/../../lib/windows/x64/libglfw3.a -lgdi32 -lopengl32 -limm32
+// #cgo darwin LDFLAGS: -framework Cocoa -framework IOKit -framework CoreVideo
+// #cgo amd64,darwin LDFLAGS: ${SRCDIR}/../../lib/macos/x64/libglfw3.a
 diff --git a/backend/sdlbackend/cflags.go b/backend/sdlbackend/cflags.go
 index 1c35025c..d788511c 100644
 --- a/backend/sdlbackend/cflags.go
@@ -63,17 +63,17 @@ index 1c35025c..d788511c 100644
  // #cgo amd64,windows LDFLAGS: -L${SRCDIR}/../../lib/windows/x64 -l:cimgui.a
  // #cgo amd64,darwin LDFLAGS: ${SRCDIR}/../../lib/macos/x64/cimgui.a
 diff --git a/backend/sdlbackend/sdl_backend.go b/backend/sdlbackend/sdl_backend.go
-index 35ca5b01..f0522248 100644
+index 17e859d0..42fbf18d 100644
 --- a/backend/sdlbackend/sdl_backend.go
 +++ b/backend/sdlbackend/sdl_backend.go
 @@ -1,6 +1,6 @@
- package sdlbackend
- 
+package sdlbackend
+
 -// #cgo amd64,linux LDFLAGS: ${SRCDIR}/../../lib/linux/x64/libSDL2.a -ldl -lGL -lX11
 +// #cgo linux LDFLAGS: -lSDL2 -ldl -lGL -lX11
- // #cgo amd64,windows LDFLAGS: -L${SRCDIR}/../../lib/windows/x64 -l:libSDL2.a -lgdi32 -lopengl32 -limm32         -mwindows  -lm -ldinput8 -ldxguid -ldxerr8 -luser32 -lgdi32 -lwinmm -limm32 -lole32 -loleaut32 -lshell32 -lsetupapi -lversion -luuid
- // #cgo darwin LDFLAGS: -framework Cocoa -framework IOKit -framework CoreVideo -framework CoreAudio
- // #cgo darwin LDFLAGS: -framework AudioToolbox -framework GameController -liconv
+// #cgo amd64,windows LDFLAGS: ${SRCDIR}/../../lib/windows/x64/libSDL2.a -lgdi32 -lopengl32 -limm32         -mwindows  -lm -ldinput8 -ldxguid -ldxerr8 -luser32 -lgdi32 -lwinmm -limm32 -lole32 -loleaut32 -lshell32 -lsetupapi -lversion -luuid
+// #cgo darwin LDFLAGS: -framework Cocoa -framework IOKit -framework CoreVideo -framework CoreAudio
+// #cgo darwin LDFLAGS: -framework AudioToolbox -framework GameController -liconv
 diff --git a/imgui/cflags.go b/imgui/cflags.go
 index 09ffcdda..cf489aa8 100644
 --- a/imgui/cflags.go
@@ -153,20 +153,20 @@ index 25966af9..168a6af6 100644
  // #cgo amd64,windows LDFLAGS: -L${SRCDIR}/../../lib/windows/x64 -l:cimgui.a
  // #cgo amd64,darwin LDFLAGS: ${SRCDIR}/../../lib/macos/x64/cimgui.a
 diff --git a/impl/glfw/cflags.go b/impl/glfw/cflags.go
-index eef0b577..7579b54e 100644
+index 79bdceb1..59bdad49 100644
 --- a/impl/glfw/cflags.go
 +++ b/impl/glfw/cflags.go
 @@ -2,9 +2,8 @@ package glfw
- 
- // #cgo CPPFLAGS: -DCIMGUI_DEFINE_ENUMS_AND_STRUCTS -DIMGUI_USE_WCHAR32
- // #cgo CXXFLAGS: --std=c++11
+
+// #cgo CPPFLAGS: -DCIMGUI_DEFINE_ENUMS_AND_STRUCTS -DIMGUI_USE_WCHAR32
+// #cgo CXXFLAGS: --std=c++11
 -// #cgo amd64,linux LDFLAGS: ${SRCDIR}/../../lib/linux/x64/cimgui.a
 -// #cgo linux CXXFLAGS: -Wno-changes-meaning -Wno-invalid-conversion -fpermissive
- // #cgo amd64,windows LDFLAGS: -L${SRCDIR}/../../lib/windows/x64 -l:cimgui.a
-+// #cgo linux LDFLAGS: ${SRCDIR}/../../lib/linux/cimgui.a
- // #cgo amd64,darwin LDFLAGS: ${SRCDIR}/../../lib/macos/x64/cimgui.a
- // #cgo arm64,darwin LDFLAGS: ${SRCDIR}/../../lib/macos/arm64/cimgui.a
- import "C"
+// #cgo amd64,windows LDFLAGS: ${SRCDIR}/../../lib/windows/x64/cimgui.a
++// // #cgo linux LDFLAGS: ${SRCDIR}/../../lib/linux/cimgui.a
+// #cgo amd64,darwin LDFLAGS: ${SRCDIR}/../../lib/macos/x64/cimgui.a
+// #cgo arm64,darwin LDFLAGS: ${SRCDIR}/../../lib/macos/arm64/cimgui.a
+import "C"
 diff --git a/templates/cflags.go.template b/templates/cflags.go.template
 index 54b03263..18daf8ca 100644
 --- a/templates/cflags.go.template
