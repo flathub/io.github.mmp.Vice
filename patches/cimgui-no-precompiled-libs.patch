@@ -127,7 +127,7 @@ index eec90e97..a7e31320 100644
  // #cgo amd64,windows LDFLAGS: ${SRCDIR}/../lib/windows/x64/cimgui.a
  // #cgo amd64,darwin LDFLAGS: ${SRCDIR}/../lib/macos/x64/cimgui.a
 diff --git a/impl/glfw/cflags.go b/impl/glfw/cflags.go
-index 79bdceb1..5ed47464 100644
+index 79bdceb1..65f84b84 100644
 --- a/impl/glfw/cflags.go
 +++ b/impl/glfw/cflags.go
 @@ -2,8 +2,7 @@ package glfw
@@ -136,10 +136,23 @@ index 79bdceb1..5ed47464 100644
  // #cgo CXXFLAGS: --std=c++11
 -// #cgo amd64,linux LDFLAGS: ${SRCDIR}/../../lib/linux/x64/cimgui.a
 -// #cgo linux CXXFLAGS: -Wno-changes-meaning -Wno-invalid-conversion -fpermissive
-+// #cgo linux LDFLAGS: ${SRCDIR}/../lib/linux/cimgui.a
++// #cgo linux LDFLAGS: ${SRCDIR}/../../lib/linux/cimgui.a
  // #cgo amd64,windows LDFLAGS: ${SRCDIR}/../../lib/windows/x64/cimgui.a
  // #cgo amd64,darwin LDFLAGS: ${SRCDIR}/../../lib/macos/x64/cimgui.a
  // #cgo arm64,darwin LDFLAGS: ${SRCDIR}/../../lib/macos/arm64/cimgui.a
+diff --git a/impl/opengl3/cflags.go b/impl/opengl3/cflags.go
+index 50909d7a..08066236 100644
+--- a/impl/opengl3/cflags.go
++++ b/impl/opengl3/cflags.go
+@@ -2,7 +2,7 @@ package opengl3
+ 
+ // #cgo CPPFLAGS: -DCIMGUI_DEFINE_ENUMS_AND_STRUCTS -DIMGUI_USE_WCHAR32
+ // #cgo CXXFLAGS: --std=c++11
+-// #cgo amd64,linux LDFLAGS: ${SRCDIR}/../../lib/linux/x64/cimgui.a
++// #cgo linux LDFLAGS: ${SRCDIR}/../../lib/linux/cimgui.a
+ // #cgo linux CXXFLAGS: -Wno-changes-meaning -Wno-invalid-conversion -fpermissive
+ // #cgo amd64,windows LDFLAGS: ${SRCDIR}/../../lib/windows/x64/cimgui.a
+ // #cgo amd64,darwin LDFLAGS: ${SRCDIR}/../../lib/macos/x64/cimgui.a
 diff --git a/implot/cflags.go b/implot/cflags.go
 index b43ae5e6..d7da0d80 100644
 --- a/implot/cflags.go
