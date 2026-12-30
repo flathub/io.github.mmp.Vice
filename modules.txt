@@ -51,7 +51,7 @@ cloud.google.com/go/storage/experimental
 cloud.google.com/go/storage/internal
 cloud.google.com/go/storage/internal/apiv2
 cloud.google.com/go/storage/internal/apiv2/storagepb
-# github.com/AllenDang/cimgui-go v1.4.0 => github.com/mmp/cimgui-go v0.0.0-20260603153430-77cbc0c31fec
+# github.com/AllenDang/cimgui-go v1.4.0 => github.com/mmp/cimgui-go v0.0.0-20261224150255-8caa995a53a5
 ## explicit; go 1.24.0
 github.com/AllenDang/cimgui-go
 github.com/AllenDang/cimgui-go/cwrappers
@@ -601,9 +601,6 @@ github.com/tklauser/go-sysconf
 # github.com/tklauser/numcpus v0.6.1
 ## explicit; go 1.13
 github.com/tklauser/numcpus
-# github.com/tosone/minimp3 v1.0.2
-## explicit; go 1.18
-github.com/tosone/minimp3
 # github.com/twpayne/go-geom v1.6.1
 ## explicit; go 1.22
 github.com/twpayne/go-geom
@@ -999,4 +996,32 @@ gopkg.in/natefinch/lumberjack.v2
 # gopkg.in/natefinch/npipe.v2 v2.0.0-20160621034901-c1b8fa8bdcce
 ## explicit
 gopkg.in/natefinch/npipe.v2
-# github.com/AllenDang/cimgui-go => github.com/mmp/cimgui-go v0.0.0-20260603153430-77cbc0c31fec
+# solace.dev/go/messaging v1.10.1
+## explicit; go 1.17
+solace.dev/go/messaging
+solace.dev/go/messaging/internal/ccsmp
+solace.dev/go/messaging/internal/ccsmp/lib/darwin
+solace.dev/go/messaging/internal/ccsmp/lib/include/solclient
+solace.dev/go/messaging/internal/ccsmp/lib/linux_amd64
+solace.dev/go/messaging/internal/ccsmp/lib/linux_arm64
+solace.dev/go/messaging/internal/impl
+solace.dev/go/messaging/internal/impl/constants
+solace.dev/go/messaging/internal/impl/core
+solace.dev/go/messaging/internal/impl/executor
+solace.dev/go/messaging/internal/impl/future
+solace.dev/go/messaging/internal/impl/logging
+solace.dev/go/messaging/internal/impl/message
+solace.dev/go/messaging/internal/impl/provisioner
+solace.dev/go/messaging/internal/impl/publisher
+solace.dev/go/messaging/internal/impl/publisher/buffer
+solace.dev/go/messaging/internal/impl/receiver
+solace.dev/go/messaging/internal/impl/validation
+solace.dev/go/messaging/pkg/solace
+solace.dev/go/messaging/pkg/solace/config
+solace.dev/go/messaging/pkg/solace/message
+solace.dev/go/messaging/pkg/solace/message/rgmid
+solace.dev/go/messaging/pkg/solace/message/sdt
+solace.dev/go/messaging/pkg/solace/metrics
+solace.dev/go/messaging/pkg/solace/resource
+solace.dev/go/messaging/pkg/solace/subcode
+# github.com/AllenDang/cimgui-go => github.com/mmp/cimgui-go v0.0.0-20261224150255-8caa995a53a5
